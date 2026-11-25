@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Objects</title>
+</head>
+
+<body>
+
+    <p id="output1"></p>
+    <p id="output2"></p>
+
+    <pre id="output3" style="background:#eee; padding:10px;"></pre>
+
+    <script>
+        // ---- YOUR WORK STARTS HERE ----
+
+        // Step 1 - Create the favouritePerson object with four properties
+        let favouritePerson = {
+            name: "Sam",
+            relationship: "Friend",
+            activity: "Gaming",
+            city: "London"
+        };
+
+        // Step 2 - Use DOT notation to display name and relationship
+        document.getElementById("output1").innerHTML = favouritePerson.name + " is my " + favouritePerson.relationship;
+
+        // Step 3 - Use BRACKET notation to display activity and city
+        document.getElementById("output2").innerHTML = "Activity: " + favouritePerson["activity"] + " in " + favouritePerson["city"];
+
+        // Step 4 - Show the object inside the code box
+        document.getElementById("output3").innerHTML = JSON.stringify(favouritePerson, null, 2);
+
+        // ---- YOUR WORK ENDS HERE ----
+    </script>
+
+</body>
+
+</html>

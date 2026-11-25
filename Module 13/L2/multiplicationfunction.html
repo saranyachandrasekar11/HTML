@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Multiplication</title>
+</head>
+
+<body>
+
+    <script>
+        // If the second number is missing (undefined), it defaults to 1
+        function multiply(num1, num2 = 1) {
+            return num1 * num2;
+        }
+
+        // Testing with one value missing (undefined)
+        let result = multiply(8); // 8 * 1
+
+        // Shows a popup box with the answer: 8
+        alert("The result is: " + result); 
+    </script>
+
+</body>
+
+</html>
