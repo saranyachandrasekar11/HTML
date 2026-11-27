@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Today Calendar</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .calendar-box {
+            background-color: #1e1e1e;
+            border: 2px solid #17D4FE;
+            border-radius: 12px;
+            padding: 30px 50px;
+            text-align: center;
+        }
+
+        #dayDisplay {
+            color: #17D4FE;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        #dateDisplay {
+            font-size: 64px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        #monthYearDisplay {
+            font-size: 22px;
+            color: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calendar-box">
+        <div id="dayDisplay"></div>
+        <div id="dateDisplay"></div>
+        <div id="monthYearDisplay"></div>
+    </div>
+
+    <script>
+        function showDate() {
+            var today = new Date();
+
+            var days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            var months = [
+                "January", "February", "March", "April", "May", "June",
+                "July", "August", "September", "October", "November", "December"
+            ];
+
+            var dayName = days[today.getDay()];
+            var dateNum = today.getDate();
+            var monthName = months[today.getMonth()];
+            var yearNum = today.getFullYear();
+
+            dateNum = (dateNum < 10) ? "0" + dateNum : dateNum;
+
+            document.getElementById("dayDisplay").innerText = dayName;
+            document.getElementById("dateDisplay").innerText = dateNum;
+            document.getElementById("monthYearDisplay").innerText = monthName + " " + yearNum;
+        }
+
+        showDate();
+    </script>
+
+</body>
+
+</html>
